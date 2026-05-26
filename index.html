@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Soporte Técnico y Redes</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.cdnfonts.com/css/architects-daughter" rel="stylesheet">
+  <link href="https://fonts.cdnfonts.com/css/advent-pro" rel="stylesheet">
+
+  <style>
+    :root {
+      --brand-bg: #02121b;
+      --brand-accent: #00c4a0;
+      --brand-accent2: #0a84c8;
+      --brand-surface: #071e2a;
+      --brand-border: #0e3348;
+      --brand-text: #e5e5e5;
+      --brand-muted: #7bafc8;
+
+      --header-font: "Architects Daughter", handwriting;
+      --page-font: "Advent Pro", sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: var(--page-font);
+      background: radial-gradient(circle at top, #08324a 0%, var(--brand-bg) 45%);
+      color: var(--brand-text);
+      line-height: 1.5;
+    }
+
+    .container {
+      width: min(1100px, 92%);
+      margin: 0 auto;
+    }
+
+    header {
+      padding: 28px 0 10px;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, rgba(0, 196, 160, 0.12), rgba(10, 132, 200, 0.12));
+      border: 1px solid var(--brand-border);
+      border-radius: 24px;
+      padding: 28px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(0, 196, 160, 0.14);
+      color: var(--brand-accent);
+      border: 1px solid rgba(0, 196, 160, 0.3);
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 1rem;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      font-family: var(--header-font);
+      font-size: clamp(2.2rem, 5vw, 4.5rem);
+      line-height: 1.05;
+      margin-bottom: 14px;
+      color: #ffffff;
+    }
+
+    .hero p {
+      font-size: clamp(1.1rem, 2vw, 1.35rem);
+      color: var(--brand-muted);
+      max-width: 760px;
+    }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 22px;
+    }
+
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      color: #fff;
+      padding: 14px 20px;
+      border-radius: 14px;
+      font-weight: 700;
+      transition: transform 0.2s ease, opacity 0.2s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      opacity: 0.95;
+    }
+
+    .btn.primary {
+      background: linear-gradient(135deg, var(--brand-accent), var(--brand-accent2));
+    }
+
+    .btn.secondary {
+      background: transparent;
+      border: 1px solid var(--brand-border);
+    }
+
+    main {
+      padding: 26px 0 48px;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .card {
+      background: rgba(7, 30, 42, 0.88);
+      border: 1px solid var(--brand-border);
+      border-radius: 20px;
+      padding: 20px;
+      min-height: 150px;
+    }
+
+    .card h2 {
+      font-family: var(--header-font);
+      color: var(--brand-accent);
+      font-size: 1.6rem;
+      margin-bottom: 10px;
+    }
+
+    .card p, .card li {
+      color: var(--brand-text);
+      font-size: 1.15rem;
+    }
+
+    .card ul {
+      list-style: none;
+      display: grid;
+      gap: 8px;
+      margin-top: 8px;
+    }
+
+    .card ul li::before {
+      content: "•";
+      color: var(--brand-accent);
+      margin-right: 8px;
+    }
+
+    .highlight {
+      margin-top: 18px;
+      background: linear-gradient(135deg, rgba(0, 196, 160, 0.16), rgba(10, 132, 200, 0.16));
+      border: 1px solid rgba(125, 175, 200, 0.24);
+      border-radius: 20px;
+      padding: 18px 20px;
+      text-align: center;
+      font-size: 1.2rem;
+      color: #fff;
+    }
+
+    footer {
+      padding: 10px 0 30px;
+      text-align: center;
+      color: var(--brand-muted);
+      font-size: 1rem;
+    }
+
+    @media (max-width: 768px) {
+      .hero, .card {
+        padding: 18px;
+        border-radius: 18px;
+      }
+
+      .services {
+        grid-template-columns: 1fr;
+      }
+
+      .cta-row {
+        flex-direction: column;
+      }
+
+      .btn {
+        width: 100%;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="container">
+    <section class="hero">
+      <span class="badge">Soporte técnico y soluciones TI</span>
+      <h1>¿PROBLEMAS CON TU EQUIPO O RED?<br>NOSOTROS LO SOLUCIONAMOS</h1>
+      <p>
+        Atención rápida y profesional para empresas y negocios.
+        Recupera estabilidad, seguridad y rendimiento con un solo proveedor.
+      </p>
+
+      <div class="cta-row">
+        <a href="#servicios" class="btn primary">Ver servicios</a>
+        <a href="#contacto" class="btn secondary">Solicitar atención</a>
+      </div>
+    </section>
+  </header>
+
+  <main class="container">
+    <section id="servicios" class="services">
+      <article class="card">
+        <h2>Soporte técnico</h2>
+        <ul>
+          <li>Mantenimiento.</li>
+          <li>Virus y limpieza de equipos.</li>
+          <li>Formateo e instalación.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2>Redes y WiFi empresarial</h2>
+        <ul>
+          <li>Instalación y optimización.</li>
+          <li>Mejor cobertura y estabilidad.</li>
+          <li>Solución de fallas de conexión.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2>Servidores y respaldos</h2>
+        <ul>
+          <li>Configuración y soporte.</li>
+          <li>Respaldo de información.</li>
+          <li>Recuperación y continuidad.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2>CCTV y seguridad</h2>
+        <ul>
+          <li>Cámaras de seguridad.</li>
+          <li>Monitoreo y grabación.</li>
+          <li>Protección para tu negocio.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2>Punto de venta</h2>
+        <ul>
+          <li>Sistemas punto de venta.</li>
+          <li>Soporte e instalación.</li>
+          <li>Soluciones para comercios.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2>Web y seguridad</h2>
+        <ul>
+          <li>Páginas web y tiendas en línea.</li>
+          <li>Seguridad informática.</li>
+          <li>Protección de datos y accesos.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section id="contacto" class="highlight">
+      Servicio rápido / Atención profesional | Precios accesibles
+    </section>
+  </main>
+
+  <footer class="container">
+    <p>Soluciones tecnológicas para hogar, negocio y empresa.</p>
+  </footer>
+</body>
+</html>
